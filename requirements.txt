@@ -1,0 +1,6 @@
+streamlit
+psutil
+plotly
+scikit-learn
+requests
+streamlit-autorefresh
